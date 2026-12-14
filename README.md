@@ -23,8 +23,8 @@ App de demostración para ordenadores móviles Zebra, hecha con el Zebra AI Data
 |---|---|
 | [Activar la licencia (PDF)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/Activating.License.With.ZLicense.Manager.And.StageNow.pdf) | Activar con ZLicense Manager y StageNow la licencia del modelo de prueba de entrega (módulo Entrega de paquetes) |
 | [Certificado de la app (PEM)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/APP_CERTIFICATE.PEM) | Certificado de firma del APK, que StageNow necesita para autorizar la app |
-| [Códigos de la demo (PDF)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/Codigos.AI.SUPER.pdf) | Códigos EAN-13 y UPC-A de los productos de la demo |
-| [Imagen de estantería (PNG)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/DEMO_Shelf.png) | Estantería de ejemplo para leer desde una pantalla |
+| [Códigos de la demo (PDF)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/Codigos.AI.SUPER.pdf) | Códigos EAN-13 y QR de los 24 productos ficticios del supermercado «Main Demo» |
+| [Imagen de estantería (PNG)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/DEMO_Shelf.png) | Estantería con 24 productos y marcas ficticios (4 etiquetas erróneas a propósito), para leer desde un monitor |
 | [Etiquetas de picking 4×6 (PDF)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/QR-Picking-Labels-4x6.pdf) | Las 30 etiquetas QR para imprimir |
 | [Etiquetas de picking en pantalla (PNG)](https://github.com/miguelslacourt/AISuperM-releases/releases/download/v2.0/QR-Picking-Labels-Screen.png) | Las 30 etiquetas en una sola imagen, para leerlas en un monitor |
 
